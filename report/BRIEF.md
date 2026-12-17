@@ -2,9 +2,9 @@
 
 ## Project
 **FinAgent: A Live Multi-Agent AI Framework for Public-Data-Driven Investment Research and Paper Trading.**
-Final-year B.Tech (AI & ML) project, SRM University Delhi-NCR, Sonipat, India.
-Team: Bhavya Gupta, Ishaan Mehra, Ayush R. Kourav. Guide / HOD / dates / roll numbers: use clearly marked placeholders like `[GUIDE NAME]`.
-Repo root: `/Users/bhavyagupta/Desktop/FinAgent-live-sem7`. Architecture rules: `AGENTS.md`. Overview: `README.md`.
+Final-year B.Tech (AI & ML) project
+
+ Architecture rules: `AGENTS.md`. Overview: `README.md`.
 Size: ~16,200 lines of Python (finagent ~12.5k incl. dashboard, tests ~3.3k, scripts), 98 pytest tests (all passing, offline).
 
 ## HARD HONESTY RULES (the report will be examined by professors)
