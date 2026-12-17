@@ -27,8 +27,7 @@ Department of Computer Science and Engineering
 
 **DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING**  
 **FACULTY OF ENGINEERING AND TECHNOLOGY**  
-**SRM UNIVERSITY DELHI-NCR, SONEPAT, HARYANA – 131029**  
-**ACADEMIC YEAR: 2025–2026**
+
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -40,7 +39,7 @@ This is to certify that the project report entitled **"FinAgent: A Live Multi-Ag
 
 
 
-students of the Department of Computer Science and Engineering, SRM University Delhi-NCR, Sonepat, Haryana, in partial fulfillment of the requirements for the award of the degree of **Bachelor of Technology in Computer Science and Engineering with Specialization in Artificial Intelligence and Machine Learning** during the academic year 2025–2026.
+students of the Department of Computer Science and Engineering, SRM University in partial fulfillment of the requirements for the award of the degree of **Bachelor of Technology in Computer Science and Engineering with Specialization in Artificial Intelligence and Machine Learning** during the academic year 2025–2026.
 
 It is certified that all corrections and suggestions indicated for internal assessment have been incorporated into this report. The project has not formed the basis for the award of any other degree, diploma, associateship, or fellowship to any candidate in this or any other university.
 
