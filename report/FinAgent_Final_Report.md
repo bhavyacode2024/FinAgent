@@ -15,9 +15,6 @@ in
 
 | Student Name | Registration / Roll Number |
 | :--- | :--- |
-| **Bhavya Gupta** | `[REGISTRATION NO. 1]` |
-| **Ishaan Mehra** | `[REGISTRATION NO. 2]` |
-| **Ayush R. Kourav** | `[REGISTRATION NO. 3]` |
 
 \vspace{1.5cm}
 
@@ -41,9 +38,7 @@ Department of Computer Science and Engineering
 
 This is to certify that the project report entitled **"FinAgent: A Live Multi-Agent AI Framework for Public-Data-Driven Investment Research and Paper Trading"** is the bonafide work carried out by:
 
-- **Bhavya Gupta** (`[REGISTRATION NO. 1]`)
-- **Ishaan Mehra** (`[REGISTRATION NO. 2]`)
-- **Ayush R. Kourav** (`[REGISTRATION NO. 3]`)
+
 
 students of the Department of Computer Science and Engineering, SRM University Delhi-NCR, Sonepat, Haryana, in partial fulfillment of the requirements for the award of the degree of **Bachelor of Technology in Computer Science and Engineering with Specialization in Artificial Intelligence and Machine Learning** during the academic year 2025–2026.
 
@@ -82,19 +77,7 @@ We confirm that:
 \vspace{2.5cm}
 
 ----------------------------------------  
-**Bhavya Gupta** (`[REGISTRATION NO. 1]`)  
-Date: `[DATE]`  
 
-\vspace{1cm}
-
-----------------------------------------  
-**Ishaan Mehra** (`[REGISTRATION NO. 2]`)  
-Date: `[DATE]`  
-
-\vspace{1cm}
-
-----------------------------------------  
-**Ayush R. Kourav** (`[REGISTRATION NO. 3]`)  
 Date: `[DATE]`  
 
 ```{=openxml}
@@ -117,10 +100,7 @@ Finally, we convey our heartfelt appreciation to our parents and family members 
 
 \vspace{1.5cm}
 
-**Bhavya Gupta**  
-**Ishaan Mehra**  
-**Ayush R. Kourav**  
-*SRM University Delhi-NCR, Sonepat*
+
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
