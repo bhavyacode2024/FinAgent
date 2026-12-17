@@ -1,0 +1,17 @@
+{
+  "risk_gate_status": "APPROVE",
+  "revision_iterations": 0,
+  "virtual_initial_capital": 1000000.0,
+  "portfolio_equity": 999301.3672,
+  "cash_balance": 533701.3672,
+  "cash_weight": 0.5344,
+  "cumulative_return": -0.00069863,
+  "daily_var_95_pct": 0.0001002967910164912,
+  "daily_var_95_dollar": 100.23,
+  "daily_cvar_95_pct": 0.00014378132940273856,
+  "daily_cvar_95_dollar": 143.68,
+  "max_drawdown_pct": 0.00028766369557669375,
+  "annualized_volatility_pct": 0.02158141370461515,
+  "hhi_concentration": 0.10943135999999998,
+  "violations": []
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "symbol": "TECH_ALPHA",
+    "sector": "TECHNOLOGY",
+    "fundamental_signal": "NEUTRAL",
+    "technical_signal": "BULLISH",
+    "sentiment_signal": "BULLISH",
+    "composite_conviction": 0.284,
+    "disagreement_score": 0.4714045207910317,
+    "disagreement_label": "MODERATE_DISAGREEMENT",
+    "target_weight": 0.2556,
+    "supporting_sources": [
+      "SEC-10K-TECH-2023",
+      "SEC-10K-TECH-2024",
+      "SYNTH_BLOOMBERG_FIXTURE (NEWS-TECH-02)",
+      "SYNTH_REUTERS_FIXTURE (NEWS-TECH-01)",
+      "TECH-10K-MDNA-1",
+      "market_data:direct_dataframe"
+    ],
+    "plain_english_takeaway": "\ud83d\udfe1 Top Pick with Divergence (25.6% weight): Solid growth outweighs technical hesitation. Sized for balanced exposure."
+  },
+  {
+    "symbol": "FIN_BETA",
+    "sector": "FINANCIALS",
+    "fundamental_signal": "NEUTRAL",
+    "technical_signal": "BULLISH",
+    "sentiment_signal": "NEUTRAL",
+    "composite_conviction": 0.2333333333333333,
+    "disagreement_score": 0.4714045207910317,
+    "disagreement_label": "MODERATE_DISAGREEMENT",
+    "target_weight": 0.21,
+    "supporting_sources": [
+      "SEC-10K-FIN-2023",
+      "SEC-10K-FIN-2024",
+      "SYNTH_WSJ_FIXTURE (NEWS-FIN-01)",
+      "market_data:direct_dataframe"
+    ],
+    "plain_english_takeaway": "\ud83d\udfe1 Moderate Stance (21.0% weight): Steady fundamentals with balanced risk. Allocated standard core weight."
+  },
+  {
+    "symbol": "HEALTH_GAMMA",
+    "sector": "HEALTHCARE",
+    "fundamental_signal": "NEUTRAL",
+    "technical_signal": "BEARISH",
+    "sentiment_signal": "BEARISH",
+    "composite_conviction": -0.26266666666666666,
+    "disagreement_score": 0.4714045207910317,
+    "disagreement_label": "MODERATE_DISAGREEMENT",
+    "target_weight": 0.0,
+    "supporting_sources": [
+      "SEC-10K-HLTH-2023",
+      "SEC-10K-HLTH-2024",
+      "SYNTH_STAT_FIXTURE (NEWS-HLTH-01)",
+      "market_data:direct_dataframe"
+    ],
+    "plain_english_takeaway": "\ud83d\udd34 Cautious / Light (0.0% weight): Weak conviction or elevated risk limits. Exposure minimized to preserve virtual capital."
+  }
+]

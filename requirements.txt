@@ -1,0 +1,22 @@
+# FinAgent — Core, Quantitative Finance, Multi-Agent & Dashboard Dependencies
+# Install with: pip install -r requirements.txt
+
+# API and Core Application
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+python-dotenv>=1.0.1
+
+# Data & Quantitative Finance (Market Data Module)
+numpy>=1.26.0
+pandas>=2.2.0
+yfinance>=0.2.40
+
+# Interactive Dashboard & Visualization
+streamlit>=1.38.0
+plotly>=5.24.0
+
+# Testing & Client
+pytest>=8.3.0
+httpx>=0.27.0

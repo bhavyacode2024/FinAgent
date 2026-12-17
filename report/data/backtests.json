@@ -1,0 +1,107 @@
+{
+  "finagent_backtest": {
+    "strategy_name": "FinAgent Multi-Agent",
+    "steps_evaluated": 4,
+    "initial_capital": 1000000.0,
+    "final_equity": 1024424.943237,
+    "cumulative_return": 0.024424943237000063,
+    "annualized_return": 3.573504327905254,
+    "annualized_volatility": 0.07154882837888721,
+    "sharpe_ratio": 21.33911438537462,
+    "max_drawdown": 0.000698632800000043,
+    "daily_var_95": 0.0,
+    "daily_cvar_95": 0.000698632800000043,
+    "total_turnover": 0.46593300000000004,
+    "total_transaction_costs": 479.594794,
+    "risk_gate_revision_rate": 0.0,
+    "mean_agent_disagreement": 0.47140452079103157,
+    "equity_curve": [
+      {
+        "timestamp": "2025-02-15 23:59:00+00:00",
+        "total_equity": 999301.3672
+      },
+      {
+        "timestamp": "2025-02-22 23:59:00+00:00",
+        "total_equity": 1007783.983408
+      },
+      {
+        "timestamp": "2025-03-01 23:59:00+00:00",
+        "total_equity": 1016155.500009
+      },
+      {
+        "timestamp": "2025-03-08 23:59:00+00:00",
+        "total_equity": 1024424.943237
+      }
+    ]
+  },
+  "equal_weight_backtest": {
+    "strategy_name": "equal_weight_benchmark",
+    "steps_evaluated": 4,
+    "initial_capital": 1000000.0,
+    "final_equity": 1022379.991371,
+    "cumulative_return": 0.022379991370999885,
+    "annualized_return": 3.0325291277677584,
+    "annualized_volatility": 0.07315932696439476,
+    "sharpe_ratio": 19.139880809159038,
+    "max_drawdown": 0.001350450000000003,
+    "daily_var_95": 3.4551940081772262e-06,
+    "daily_cvar_95": 0.001350450000000003,
+    "total_turnover": 0.9012480000000002,
+    "total_transaction_costs": 932.128589,
+    "risk_gate_revision_rate": 0.0,
+    "mean_agent_disagreement": 0.0,
+    "equity_curve": [
+      {
+        "timestamp": "2025-02-15 23:59:00+00:00",
+        "total_equity": 998649.55
+      },
+      {
+        "timestamp": "2025-02-22 23:59:00+00:00",
+        "total_equity": 1006732.976561
+      },
+      {
+        "timestamp": "2025-03-01 23:59:00+00:00",
+        "total_equity": 1014638.789131
+      },
+      {
+        "timestamp": "2025-03-08 23:59:00+00:00",
+        "total_equity": 1022379.991371
+      }
+    ]
+  },
+  "buy_and_hold_backtest": {
+    "strategy_name": "buy_and_hold_benchmark",
+    "steps_evaluated": 4,
+    "initial_capital": 1000000.0,
+    "final_equity": 1022949.348873,
+    "cumulative_return": 0.02294934887299993,
+    "annualized_return": 3.1764780693573558,
+    "annualized_volatility": 0.07458654175289185,
+    "sharpe_ratio": 19.247590068392697,
+    "max_drawdown": 0.001350450000000003,
+    "daily_var_95": 0.0,
+    "daily_cvar_95": 0.001350450000000003,
+    "total_turnover": 0.8999999999999999,
+    "total_transaction_costs": 900.45,
+    "risk_gate_revision_rate": 0.0,
+    "mean_agent_disagreement": 0.0,
+    "equity_curve": [
+      {
+        "timestamp": "2025-02-15 23:59:00+00:00",
+        "total_equity": 998649.55
+      },
+      {
+        "timestamp": "2025-02-22 23:59:00+00:00",
+        "total_equity": 1006749.288374
+      },
+      {
+        "timestamp": "2025-03-01 23:59:00+00:00",
+        "total_equity": 1014849.610499
+      },
+      {
+        "timestamp": "2025-03-08 23:59:00+00:00",
+        "total_equity": 1022949.348873
+      }
+    ]
+  }
+}

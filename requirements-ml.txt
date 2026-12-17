@@ -1,0 +1,14 @@
+# FinAgent — Optional ML, NLP & Persistence Dependencies
+# Install in addition to requirements.txt when enabling full local FinBERT inference,
+# vector retrieval, or MongoDB state storage:
+#   pip install -r requirements.txt -r requirements-ml.txt
+
+# Financial Sentiment Classification (ProsusAI/finbert)
+transformers>=4.44.0
+torch>=2.2.0
+
+# SEC Filing Vector Index (FAISS)
+faiss-cpu>=1.8.0
+
+# Portfolio & Decision Persistence (MongoDB)
+pymongo>=4.8.0

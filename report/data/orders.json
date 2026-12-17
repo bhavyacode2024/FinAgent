@@ -1,0 +1,32 @@
+[
+  {
+    "order_id": "ord-641f823d51",
+    "decision_id": "dec-7bb33adf85c4",
+    "timestamp": "2025-03-15T23:59:00Z",
+    "symbol": "FIN_BETA",
+    "side": "BUY",
+    "quantity": 2012.575723161584,
+    "reference_price": 104.3439,
+    "execution_price": 104.39607194999999,
+    "gross_notional": 210104.99999999997,
+    "transaction_cost": 210.10499999999996,
+    "slippage_cost": 104.9999999999749,
+    "realized_pnl": -210.10499999999996,
+    "resulting_cash": 789684.895
+  },
+  {
+    "order_id": "ord-40478e5741",
+    "decision_id": "dec-7bb33adf85c4",
+    "timestamp": "2025-03-15T23:59:00Z",
+    "symbol": "TECH_ALPHA",
+    "side": "BUY",
+    "quantity": 1429.7509011458144,
+    "reference_price": 178.7724,
+    "execution_price": 178.86178619999998,
+    "gross_notional": 255727.79999999996,
+    "transaction_cost": 255.72779999999997,
+    "slippage_cost": 127.79999999996932,
+    "realized_pnl": -255.72779999999997,
+    "resulting_cash": 533701.3672000001
+  }
+]

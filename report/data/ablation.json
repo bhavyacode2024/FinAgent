@@ -1,0 +1,180 @@
+{
+  "full_finagent": {
+    "enabled_agents": [
+      "fundamental",
+      "macro",
+      "risk_gate",
+      "sentiment",
+      "technical"
+    ],
+    "return_delta_vs_full": 0.0,
+    "metrics": {
+      "strategy_name": "full_finagent",
+      "steps_evaluated": 4,
+      "initial_capital": 1000000.0,
+      "final_equity": 1024424.943237,
+      "cumulative_return": 0.024424943237000063,
+      "annualized_return": 3.573504327905254,
+      "annualized_volatility": 0.07154882837888721,
+      "sharpe_ratio": 21.33911438537462,
+      "max_drawdown": 0.000698632800000043,
+      "daily_var_95": 0.0,
+      "daily_cvar_95": 0.000698632800000043,
+      "total_turnover": 0.46593300000000004,
+      "total_transaction_costs": 479.594794,
+      "risk_gate_revision_rate": 0.0,
+      "mean_agent_disagreement": 0.47140452079103157
+    }
+  },
+  "no_fundamental": {
+    "enabled_agents": [
+      "macro",
+      "risk_gate",
+      "sentiment",
+      "technical"
+    ],
+    "return_delta_vs_full": 0.0099173,
+    "metrics": {
+      "strategy_name": "no_fundamental",
+      "steps_evaluated": 4,
+      "initial_capital": 1000000.0,
+      "final_equity": 1034342.246689,
+      "cumulative_return": 0.03434224668899999,
+      "annualized_return": 7.391673781006572,
+      "annualized_volatility": 0.10048235993486143,
+      "sharpe_ratio": 21.2974091652581,
+      "max_drawdown": 0.0009978325000000732,
+      "daily_var_95": 0.0,
+      "daily_cvar_95": 0.0009978325000000732,
+      "total_turnover": 0.6656750000000001,
+      "total_transaction_costs": 680.564874,
+      "risk_gate_revision_rate": 0.0,
+      "mean_agent_disagreement": 0.16666666666666666
+    }
+  },
+  "no_technical": {
+    "enabled_agents": [
+      "fundamental",
+      "macro",
+      "risk_gate",
+      "sentiment"
+    ],
+    "return_delta_vs_full": -0.01951972,
+    "metrics": {
+      "strategy_name": "no_technical",
+      "steps_evaluated": 4,
+      "initial_capital": 1000000.0,
+      "final_equity": 1004905.219142,
+      "cumulative_return": 0.004905219142000039,
+      "annualized_return": 0.3610729851992662,
+      "annualized_volatility": 0.014053397584710504,
+      "sharpe_ratio": 21.95454832457199,
+      "max_drawdown": 0.00010263420000000689,
+      "daily_var_95": 0.0,
+      "daily_cvar_95": 0.00010263420000000689,
+      "total_turnover": 0.06840700000000002,
+      "total_transaction_costs": 73.111057,
+      "risk_gate_revision_rate": 0.0,
+      "mean_agent_disagreement": 0.3333333333333333
+    }
+  },
+  "no_sentiment": {
+    "enabled_agents": [
+      "fundamental",
+      "macro",
+      "risk_gate",
+      "technical"
+    ],
+    "return_delta_vs_full": 0.00735491,
+    "metrics": {
+      "strategy_name": "no_sentiment",
+      "steps_evaluated": 4,
+      "initial_capital": 1000000.0,
+      "final_equity": 1031779.856626,
+      "cumulative_return": 0.031779856625999914,
+      "annualized_return": 6.177675657819145,
+      "annualized_volatility": 0.09328346299970253,
+      "sharpe_ratio": 21.246572981968328,
+      "max_drawdown": 0.0009453149999999466,
+      "daily_var_95": 0.0,
+      "daily_cvar_95": 0.0009453149999999466,
+      "total_turnover": 0.630604,
+      "total_transaction_costs": 644.148097,
+      "risk_gate_revision_rate": 0.0,
+      "mean_agent_disagreement": 0.5
+    }
+  },
+  "no_macro": {
+    "enabled_agents": [
+      "fundamental",
+      "risk_gate",
+      "sentiment",
+      "technical"
+    ],
+    "return_delta_vs_full": 0.0,
+    "metrics": {
+      "strategy_name": "no_macro",
+      "steps_evaluated": 4,
+      "initial_capital": 1000000.0,
+      "final_equity": 1024424.943237,
+      "cumulative_return": 0.024424943237000063,
+      "annualized_return": 3.573504327905254,
+      "annualized_volatility": 0.07154882837888721,
+      "sharpe_ratio": 21.33911438537462,
+      "max_drawdown": 0.000698632800000043,
+      "daily_var_95": 0.0,
+      "daily_cvar_95": 0.000698632800000043,
+      "total_turnover": 0.46593300000000004,
+      "total_transaction_costs": 479.594794,
+      "risk_gate_revision_rate": 0.0,
+      "mean_agent_disagreement": 0.47140452079103157
+    }
+  },
+  "no_risk_gate": {
+    "enabled_agents": [
+      "fundamental",
+      "macro",
+      "sentiment",
+      "technical"
+    ],
+    "return_delta_vs_full": 0.0,
+    "metrics": {
+      "strategy_name": "no_risk_gate",
+      "steps_evaluated": 4,
+      "initial_capital": 1000000.0,
+      "final_equity": 1024424.943237,
+      "cumulative_return": 0.024424943237000063,
+      "annualized_return": 3.573504327905254,
+      "annualized_volatility": 0.07154882837888721,
+      "sharpe_ratio": 21.33911438537462,
+      "max_drawdown": 0.000698632800000043,
+      "daily_var_95": 0.0,
+      "daily_cvar_95": 0.000698632800000043,
+      "total_turnover": 0.46593300000000004,
+      "total_transaction_costs": 479.594794,
+      "risk_gate_revision_rate": 0.0,
+      "mean_agent_disagreement": 0.47140452079103157
+    }
+  },
+  "equal_weight_benchmark": {
+    "enabled_agents": [],
+    "return_delta_vs_full": -0.00079131,
+    "metrics": {
+      "strategy_name": "equal_weight_benchmark",
+      "steps_evaluated": 4,
+      "initial_capital": 1000000.0,
+      "final_equity": 1023633.631163,
+      "cumulative_return": 0.0236336311630001,
+      "annualized_return": 3.3561858673449674,
+      "annualized_volatility": 0.07722725813812178,
+      "sharpe_ratio": 19.140038769169436,
+      "max_drawdown": 0.0014254765000000225,
+      "daily_var_95": 3.6161899193796077e-06,
+      "daily_cvar_95": 0.0014254765000000225,
+      "total_turnover": 0.9513870000000001,
+      "total_transaction_costs": 983.533772,
+      "risk_gate_revision_rate": 0.0,
+      "mean_agent_disagreement": 0.0
+    }
+  }
+}

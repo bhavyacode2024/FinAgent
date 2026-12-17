@@ -1,0 +1,110 @@
+[
+  {
+    "transaction_cost_bps": 0.0,
+    "max_position_weight": 0.25,
+    "cumulative_return": 0.024498631684000127,
+    "sharpe_ratio": 22.930702508275782,
+    "max_drawdown": 0.00022999999999995246,
+    "total_turnover": 0.46010799999999996,
+    "total_transaction_costs": 0.0
+  },
+  {
+    "transaction_cost_bps": 0.0,
+    "max_position_weight": 0.35,
+    "cumulative_return": 0.02491238524799999,
+    "sharpe_ratio": 22.93439151775458,
+    "max_drawdown": 0.00023280000000003298,
+    "total_turnover": 0.4657110000000001,
+    "total_transaction_costs": 0.0
+  },
+  {
+    "transaction_cost_bps": 0.0,
+    "max_position_weight": 0.5,
+    "cumulative_return": 0.02491238524799999,
+    "sharpe_ratio": 22.93439151775458,
+    "max_drawdown": 0.00023280000000003298,
+    "total_turnover": 0.4657110000000001,
+    "total_transaction_costs": 0.0
+  },
+  {
+    "transaction_cost_bps": 10.0,
+    "max_position_weight": 0.25,
+    "cumulative_return": 0.024017105758999957,
+    "sharpe_ratio": 21.329003499424058,
+    "max_drawdown": 0.0006902300000000139,
+    "total_turnover": 0.460325,
+    "total_transaction_costs": 473.900104
+  },
+  {
+    "transaction_cost_bps": 10.0,
+    "max_position_weight": 0.35,
+    "cumulative_return": 0.024424943237000063,
+    "sharpe_ratio": 21.33911438537462,
+    "max_drawdown": 0.000698632800000043,
+    "total_turnover": 0.46593300000000004,
+    "total_transaction_costs": 479.594794
+  },
+  {
+    "transaction_cost_bps": 10.0,
+    "max_position_weight": 0.5,
+    "cumulative_return": 0.024424943237000063,
+    "sharpe_ratio": 21.33911438537462,
+    "max_drawdown": 0.000698632800000043,
+    "total_turnover": 0.46593300000000004,
+    "total_transaction_costs": 479.594794
+  },
+  {
+    "transaction_cost_bps": 25.0,
+    "max_position_weight": 0.25,
+    "cumulative_return": 0.023294014975000055,
+    "sharpe_ratio": 19.213487934408885,
+    "max_drawdown": 0.001380574999999995,
+    "total_turnover": 0.460649,
+    "total_transaction_costs": 1185.545618
+  },
+  {
+    "transaction_cost_bps": 25.0,
+    "max_position_weight": 0.35,
+    "cumulative_return": 0.02369295854799991,
+    "sharpe_ratio": 19.23101188517889,
+    "max_drawdown": 0.001397381999999947,
+    "total_turnover": 0.46626500000000015,
+    "total_transaction_costs": 1199.801848
+  },
+  {
+    "transaction_cost_bps": 25.0,
+    "max_position_weight": 0.5,
+    "cumulative_return": 0.02369295854799991,
+    "sharpe_ratio": 19.23101188517889,
+    "max_drawdown": 0.001397381999999947,
+    "total_turnover": 0.46626500000000015,
+    "total_transaction_costs": 1199.801848
+  },
+  {
+    "transaction_cost_bps": 50.0,
+    "max_position_weight": 0.25,
+    "cumulative_return": 0.022086720432999973,
+    "sharpe_ratio": 16.289234156024836,
+    "max_drawdown": 0.0025311500000000375,
+    "total_turnover": 0.46119299999999996,
+    "total_transaction_costs": 2373.747274
+  },
+  {
+    "transaction_cost_bps": 50.0,
+    "max_position_weight": 0.35,
+    "cumulative_return": 0.02247078792200008,
+    "sharpe_ratio": 16.31499620687578,
+    "max_drawdown": 0.002561964000000083,
+    "total_turnover": 0.46682200000000007,
+    "total_transaction_costs": 2402.324926
+  },
+  {
+    "transaction_cost_bps": 50.0,
+    "max_position_weight": 0.5,
+    "cumulative_return": 0.02247078792200008,
+    "sharpe_ratio": 16.31499620687578,
+    "max_drawdown": 0.002561964000000083,
+    "total_turnover": 0.46682200000000007,
+    "total_transaction_costs": 2402.324926
+  }
+]

@@ -1,0 +1,1 @@
+"""FinAgent automated test suite."""

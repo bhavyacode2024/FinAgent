@@ -1,0 +1,46 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Testing and tooling caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Packaging and build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Application logs and local runtime data
+logs/
+*.log
+data/raw/
+data/processed/
+data/cache/
+data/faiss_index/
+reports/
+
+# macOS and IDE files
+.DS_Store
+.vscode/
+.idea/
+*.swp

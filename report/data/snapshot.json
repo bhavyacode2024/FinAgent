@@ -1,0 +1,26 @@
+{
+  "cash": 533701.3672,
+  "total_equity": 999301.3672,
+  "weights": {
+    "FIN_BETA": 0.210147,
+    "TECH_ALPHA": 0.255779
+  },
+  "positions": {
+    "FIN_BETA": {
+      "symbol": "FIN_BETA",
+      "quantity": 2012.575723161584,
+      "average_cost": 104.39607194999999,
+      "market_price": 104.3439,
+      "market_value": 210000.0,
+      "unrealized_pnl": -104.9999999999749
+    },
+    "TECH_ALPHA": {
+      "symbol": "TECH_ALPHA",
+      "quantity": 1429.7509011458144,
+      "average_cost": 178.86178619999998,
+      "market_price": 178.7724,
+      "market_value": 255600.0,
+      "unrealized_pnl": -127.79999999996932
+    }
+  }
+}
